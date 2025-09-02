@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <title>Bootstrap Form</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="form-container">
+        <div class="card shadow">
+          <div class="card-header bg-primary text-white">
+            <h2 class="card-title mb-0">
+              <i class="bi bi-person-plus-fill me-2">
+                User Registration Form
+              </i>
+            </h2>
+          </div>
+          <div class="card-body">
+            <form id="registrationForm" novalidate>
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="firstName" class="form-label">
+                    First Name <span class="text-danger">*</span>
+                  </label>
+                  <div class="custom-validation">
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="firstName"
+                      pattern="^[A-Za-z]{2,50}$"
+                      aria-describedby="firstNameHelp"
+                      autocomplete="given-name"
+                      required
+                    />
+                    <i
+                      class="bi bi-check-circle-fill validation-icon"
+                      style="display: none"
+                    ></i>
+                    <div class="invalid-feedback" id="firstNameError"></div>
+                  </div>
+                  <div id="firstNameHelp" class="form-text">
+                    Only letters, 2-50 characters
+                  </div>
+                </div>
+              </div>
+              <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                <button type="reset" class="btn btn-outline-secondary me-md-2">
+                  <i class="bi bi-arrow-clockwise me-1"></i>
+                  Reset Form
+                </button>
+                <button type="submit" class="btn btn-primary" id="submitBtn">
+                  <i class="bi bi-person-check me-1"></i>
+                  Create Account
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="validation.js"></script>
+  </body>
+</html>
